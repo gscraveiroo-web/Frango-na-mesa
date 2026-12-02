@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Frango na Mesa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Frango na Mesa</h1>
+        <p>Receitas deliciosas para o seu dia a dia!</p>
+    </header>
+
+    <main>
+
+        <section class="receitas">
+
+            <h2>Nossas receitas</h2>
+
+            
+
+            <div id="lista-receitas"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Frango na Mesa © 2026 | Programação Web Coding | Gabriel Craveiro - 04212626</p>
+    </footer>
+<div id="modal-receita" class="modal">
+    <div class="modal-conteudo">
+        <button class="fechar-modal" onclick="fecharReceita()">&times;</button>
+
+        <img id="modal-imagem" src="" alt="Foto da receita">
+
+        <div class="modal-texto">
+            <h2 id="modal-titulo"></h2>
+
+            <h3>Ingredientes</h3>
+            <ul id="modal-ingredientes"></ul>
+
+            <h3>Modo de preparo</h3>
+            <p id="modal-preparo"></p>
+        </div>
+    </div>
+</div>
+    <script src="script.js"></script>
+
+</body>
+</html>
+
